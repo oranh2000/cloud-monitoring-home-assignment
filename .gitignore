@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+.venv/
+
+# Created when you run the app (scan history) - not part of the code
+history.json
+history.db
+
+# Terraform: downloaded plugins and the "state" (a record of your real AWS resources,
+# can contain sensitive info). Never upload these. Keep .terraform.lock.hcl.
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.pdf
+
+# Mac
+.DS_Store

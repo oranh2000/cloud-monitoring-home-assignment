@@ -1,0 +1,21 @@
+From: PayPal Security Team <security@paypa1.com>
+Reply-To: support-desk@mail-helpdesk.ru
+To: you@example.com
+Subject: URGENT: Your account has been locked!!
+
+Dear Customer,
+
+We detected unusual activity on your PayPal account. Your account has been locked
+and will be closed within 24 hours unless you verify your account immediately.
+
+Please login to your account here to confirm your password:
+http://192.168.10.45/paypal/login.php
+
+Or use this secure link: https://paypal-secure-login.xyz/verify?id=88213
+
+For your refund, please review the attached invoice.
+
+Attachment: Invoice_2026.pdf.exe
+
+Thank you,
+PayPal Security

@@ -1,0 +1,12 @@
+From: Dana Cohen <dana.cohen@example.com>
+To: you@example.com
+Subject: Notes from today's meeting
+
+Hi,
+
+Thanks for joining the meeting today. I've put the notes and the action items
+in the shared folder: https://docs.google.com/document/d/abc123
+
+Let me know if I missed anything, and see you next week.
+
+Dana
